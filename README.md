@@ -4,7 +4,7 @@
 
 A MATLAB application that detects a vehicle's number plate, separates its characters, and reads the text using template matching. Built with the Image Processing Toolbox for single-line plates.
 
-https://github.com/user-attachments/assets/d28db939-97d1-4d6f-b635-1d10df730e89
+https://github.com/user-attachments/assets/fa6a1463-82c0-48dc-a2e6-c4d2bb041bf3
 
 The video shows a synthetic scene with matching-font templates. Real-photo results are reported below.
 
