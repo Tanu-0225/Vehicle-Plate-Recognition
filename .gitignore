@@ -1,0 +1,5 @@
+# Generated models, benchmark output and MATLAB editor backups
+NewTemplates.mat
+benchmark-results/
+demo-output/
+*.asv
