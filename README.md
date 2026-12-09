@@ -1,6 +1,6 @@
 # Vehicle Plate Recognition in MATLAB
 
-**Project year: 2021**
+**Project year: 2021 (Updated in 2025)**
 
 A MATLAB application that detects a vehicle's number plate, separates its characters, and reads the text using template matching. Built with the Image Processing Toolbox for single-line plates.
 
